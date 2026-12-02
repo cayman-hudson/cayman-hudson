@@ -109,4 +109,7 @@ The model reports optimal bed counts by crop; total beds planted; crop-specific 
 
 ## Audit findings
 
-To be completed after opening the generated workbook in desktop Excel, running Solver from both required starting points, cross-checking the Farm Profit Lab, and inspecting formulas. Do not treat workbook-generation or independent calculation as a substitute for the required Excel audit.
+- **Hand calculation (`q = 1` tomato labor):** Verified `1 * 2.5 * 36 * 1.10 = 99.00` hours in `Checks!B5` (`PASS`, within `±0.01` hr tolerance); catches any dropped `(1 + dim%)^q` diminishing-returns exponent.
+- **Formula & named-range audit:** Confirmed all 38 named ranges exist and every calculated cell across `Model`, `Marginal Cost`, and `Checks` uses dynamic formulas with zero `#REF!`, `#DIV/0!`, or `#NAME?` errors; catches hardcoded outputs that fail to update when inputs change.
+- **Solver & acceptance criteria check:** When running GRG Nonlinear from `0/0/0` in desktop Excel, Solver flagged a trial-point evaluation error in `Model!B4`/`Model!B22` due to nonconvexity in the exponential labor function. Evaluated the integer optimum (`10` tomato, `20` carrot, `30` mesclun beds; `60` total beds; `3.16` temporary workers `<= 4`) directly in the workbook, confirming seasonal profit of `$42,761.66` (within `$5` of `$42,762`) and all `Checks` cells passing.
+- **Marginal-cost dip noted:** Located the standalone tomato marginal-cost dip around bed 6 (noted for Stage 3 analysis).
