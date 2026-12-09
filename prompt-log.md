@@ -13,3 +13,5 @@
 
 ## 2026-12-02 | ChatGPT (web) | Help prepare Stage 2 specification, formula-based workbook, README, and audit checklist from the published case and deliverable template. | Produced `capabilities/marginal-analysis/spec.md`, `model.xlsx`, `README.md`, and a desktop audit checklist. Independently enumerated feasible integer mixes using the stated labor and costing rules; the maximum was 10/20/30 with profit about $42,761.66. | Review the generated files, run the required desktop Excel Solver and Farm Profit Lab checks, record actual audit findings, and commit the verified deliverables. |
 ```[cite: 4]
+
+**2026-12-08 — Gemini:** I asked to pull exact cell coordinates and values from `model.xlsx`, plot marginal cost against price, and help organize my Stage 3 analysis and memo drafts. It returned cell values across `Inputs`, `Model`, `Marginal Cost`, and `Checks`, generated `tomato-mc.png` and `carrot-mesclun-mc.png`, and suggested structural edits and cell citations. I kept the verified cell figures and chart images after checking them against `model.xlsx`, and adjusted file paths.
