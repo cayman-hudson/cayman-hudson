@@ -17,7 +17,7 @@ This capability contains the specification and Excel model for the Perfect Compe
 
 ## Exercised in
 
-Perfect Competition — Stage 2: Spec, Build, Audit.
+Perfect Competition — Stage 2: Spec, Build, Audit; Stage 3: Analysis + Prompt Log.
 
 ## Important status note
 
