@@ -15,3 +15,13 @@
 ```[cite: 4]
 
 **2026-12-08 — Gemini:** I asked to pull exact cell coordinates and values from `model.xlsx`, plot marginal cost against price, and help organize my Stage 3 analysis and memo drafts. It returned cell values across `Inputs`, `Model`, `Marginal Cost`, and `Checks`, generated `tomato-mc.png` and `carrot-mesclun-mc.png`, and suggested structural edits and cell citations. I kept the verified cell figures and chart images after checking them against `model.xlsx`, and adjusted file paths.
+
+
+## Reflection:
+
+AI was useful throughout this project, particularly in developing the initial workbook structure, organizing the marginal cost calculations, generating visualizations, and helping organize the Stage 3 analysis. It also helped identify the optimal production mix and explain the economic reasoning behind the results.
+
+However, AI-generated work required verification. I needed to check that formulas, cell references, and reported values accurately reflected the workbook, particularly when preparing the marginal cost analysis and comparing the model's results against my original Stage 1 hypothesis. I also made sure the final analysis and recommendations were consistent with the model.
+
+
+Overall, this project demonstrated how AI can assist with building and analyzing an economic model, but also why independently checking formulas, assumptions, and results remains important.
