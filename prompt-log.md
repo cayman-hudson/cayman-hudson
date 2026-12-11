@@ -24,3 +24,26 @@ However, AI-generated work required verification. I needed to check that formula
 
 
 Overall, this project demonstrated how AI can assist with building and analyzing an economic model, but also why independently checking formulas, assumptions, and results remains important.
+
+
+# Prompt Log: Economic Research Paper
+
+**Topic:** U.S. Section 301 Tariffs on Mature-Node Semiconductors  
+**Dates:** December 9–10, 2026  
+
+---
+
+## Session Log
+
+### Session 1: Framing & Official Source Identification (December 9, 2026)
+* **What I Asked:** Requested assistance identifying primary U.S. government data sources and policy documents covering the U.S. 50% Section 301 tariff on Chinese mature-node (legacy) semiconductors, downstream manufacturing exposure, and domestic semiconductor output/price trends.
+* **What Came Back:** Suggested primary datasets and agency reports from the Office of the U.S. Trade Representative (USTR), the U.S. Department of Commerce Bureau of Industry and Security (BIS), and the Federal Reserve Bank of St. Louis.
+* **Verification & Action Taken:** Verified every URL and exact statistic directly against the original federal sources:
+  * Confirmed the 50% tariff rate effective January 1, 2025, via USTR's September 18, 2024 *Federal Register* Notice of Modification (89 FR 76581) and USTR's November 25, 2026 Section 301 press release.
+  * Confirmed the finding that at least two-thirds of surveyed U.S. products contain PRC-fabricated mature-node chips (representing ~2.8% of unit count and ~1.3% of value) and downstream supply-chain visibility percentages (17% full confidence, 17% fairly high confidence) in BIS's December 6, 2024 *Public Report on the Use of Mature-Node Semiconductors*.
+
+
+### Session 2: Conceptual Model & Figure Specification (December 9–10, 2026)
+* **What I Asked:** Asked to generate a conceptual import-tariff supply-and-demand welfare diagram calibrated to the 50% Section 301 tariff rate and short-run domestic supply inelasticity, and clarified whether the diagram plotted raw empirical coordinates or conceptual welfare areas.
+* **What Came Back:** Initial web example was a generic textbook tariff diagram; subsequent generation produced a custom conceptual diagram (`figures/tariff-welfare-diagram.png`) labeling $S_{\text{domestic}}$ (steep short-run supply), $D_{\text{U.S.}}$ (downstream U.S. manufacturers), the 50% tariff wedge ($P_t = P_w \times 1.50$), producer surplus gain ($a$), tariff revenue ($c$), and deadweight loss ($b$ and $d$).
+* **Verification & Action Taken:** Explicitly framed as a conceptual supply-and-demand welfare model calibrated to verified USTR/BIS/FRED parameters rather than plotted spreadsheet coordinates.
