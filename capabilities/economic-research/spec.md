@@ -10,7 +10,6 @@
 5. **Federal Reserve Bank of St. Louis (FRED) / Board of Governors:** *Industrial Production: Manufacturing: Durable Goods: Semiconductor and Other Electronic Component* (`IPG3344S`), tracking monthly U.S. semiconductor manufacturing output from 2020 through late 2026 (including 136.2966 in October 2026 vs. 127.4866 in September 2026, index 2022 = 100).
 
 ## 2. Planned Model & Visual Figure
-* **File Path:** `figures/tariff-welfare-diagram.png`
 * **Visual Type:** Conceptual import-tariff supply-and-demand welfare diagram (axes represent general price and quantity relationships calibrated to the 50% Section 301 tariff rate).
 * **Elements Depicted:**
   * Downward-sloping U.S. downstream manufacturer demand curve ($D_{\text{U.S.}}$).
