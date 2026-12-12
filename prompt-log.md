@@ -47,3 +47,11 @@ Overall, this project demonstrated how AI can assist with building and analyzing
 * **What I Asked:** Asked to generate a conceptual import-tariff supply-and-demand welfare diagram calibrated to the 50% Section 301 tariff rate and short-run domestic supply inelasticity, and clarified whether the diagram plotted raw empirical coordinates or conceptual welfare areas.
 * **What Came Back:** Initial web example was a generic textbook tariff diagram; subsequent generation produced a custom conceptual diagram (`figures/tariff-welfare-diagram.png`) labeling $S_{\text{domestic}}$ (steep short-run supply), $D_{\text{U.S.}}$ (downstream U.S. manufacturers), the 50% tariff wedge ($P_t = P_w \times 1.50$), producer surplus gain ($a$), tariff revenue ($c$), and deadweight loss ($b$ and $d$).
 * **Verification & Action Taken:** Explicitly framed as a conceptual supply-and-demand welfare model calibrated to verified USTR/BIS/FRED parameters rather than plotted spreadsheet coordinates.
+
+## Reflection
+
+AI was a useful tool in the process of finishing this paper. It was most helpful in helping me conduct research and find reputable sources. It also helped generate a figure based on my specifications which helped visualize and support various points made in the paper. 
+
+I made sure to check and verify any assistance that AI provided. I made sure the generated figure actually matched my specification and intentions. I also reviewed the sources AI provided. I did have to direct AI to make sure to only provide me legitimate, reputable sources. Initially it was providing random company websites as sources for the issues and concepts I wanted to research. However after giving clear guidance AI proceeded to provide more quality sources such as legitimate government sites which proved useful. 
+
+Overall AI was helpful in crafting this paper. It really aided in research. It was an interesting and I feel worthwhile experience having AI help generate my own figure that supports the paper. 
